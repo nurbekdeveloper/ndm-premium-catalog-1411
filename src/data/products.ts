@@ -6841,20 +6841,75 @@ export const products: Product[] = [
     id: "ppr-elbow-90",
     name: "Отвод 90 градусов",
     category: "hydro-plast",
-    images: [hydroPlastElbow90],
+    images: [hpElbow90New],
     description: {
       uz: "Polipropilen 90 graduslik burilish. Quvur tizimlarini buklash uchun.",
       ru: "Отвод 90 градусов из полипропилена. Для изгиба трубопроводных систем."
     },
     specs: [
-      { label: { uz: "Diametr Ø20", ru: "Диаметр Ø20" }, value: "400m / HPF0201" },
-      { label: { uz: "Diametr Ø25", ru: "Диаметр Ø25" }, value: "250m / HPF0202" },
-      { label: { uz: "Diametr Ø32", ru: "Диаметр Ø32" }, value: "100m / HPF0203" },
-      { label: { uz: "Diametr Ø40", ru: "Диаметр Ø40" }, value: "60m / HPF0204" },
-      { label: { uz: "Diametr Ø50", ru: "Диаметр Ø50" }, value: "40m / HPF0205" },
-      { label: { uz: "Diametr Ø63", ru: "Диаметр Ø63" }, value: "20m / HPF0206" }
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "400 dona (100x4) / 113 02 0020 / 955 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "250 dona (50x5) / 113 02 0025 / 1 555 so'm" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "100 dona (25x4) / 113 02 0032 / 2 880 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "60 dona (15x4) / 113 02 0040 / 4 665 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "40 dona (10x4) / 113 02 0050 / 7 915 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "20 dona (5x4) / 113 02 0063 / 15 000 so'm" }
     ]
   },
+  {
+    id: "ppr-reducer",
+    name: "Переходник",
+    category: "hydro-plast",
+    images: [hpReducer],
+    description: {
+      uz: "Polipropilen o'tkazgich (perexodnik). Turli diametrli quvurlarni ulash uchun.",
+      ru: "Переходник из полипропилена. Для соединения труб разного диаметра."
+    },
+    specs: [
+      { label: { uz: "Ø25/20", ru: "Ø25/20" }, value: "600 dona (150x4) / 113 13 2520 / 690 so'm" },
+      { label: { uz: "Ø32/20", ru: "Ø32/20" }, value: "400 dona (100x4) / 113 13 3220 / 905 so'm" },
+      { label: { uz: "Ø32/25", ru: "Ø32/25" }, value: "300 dona (75x4) / 113 13 3225 / 1 085 so'm" },
+      { label: { uz: "Ø40/20", ru: "Ø40/20" }, value: "300 dona (75x4) / 113 13 4020 / 1 446 so'm" },
+      { label: { uz: "Ø40/25", ru: "Ø40/25" }, value: "250 dona (50x5) / 113 13 4025 / 1 567 so'm" },
+      { label: { uz: "Ø40/32", ru: "Ø40/32" }, value: "200 dona (50x4) / 113 13 4032 / 2 170 so'm" },
+      { label: { uz: "Ø50/20", ru: "Ø50/20" }, value: "200 dona (50x4) / 113 13 5020 / 2 290 so'm" },
+      { label: { uz: "Ø50/25", ru: "Ø50/25" }, value: "160 dona (40x4) / 113 13 5025 / 2 535 so'm" },
+      { label: { uz: "Ø50/32", ru: "Ø50/32" }, value: "160 dona (40x4) / 113 13 5032 / 2 570 so'm" },
+      { label: { uz: "Ø50/40", ru: "Ø50/40" }, value: "125 dona (25x5) / 113 13 5040 / 3 135 so'm" },
+      { label: { uz: "Ø63/25", ru: "Ø63/25" }, value: "100 dona (25x4) / 113 13 6325 / 4 340 so'm" },
+      { label: { uz: "Ø63/32", ru: "Ø63/32" }, value: "80 dona (20x4) / 113 13 6332 / 4 580 so'm" },
+      { label: { uz: "Ø63/40", ru: "Ø63/40" }, value: "90 dona (15x6) / 113 13 6340 / 4 820 so'm" },
+      { label: { uz: "Ø63/50", ru: "Ø63/50" }, value: "60 dona (15x4) / 113 13 6350 / 5 060 so'm" }
+    ]
+  },
+  {
+    id: "hp-pex-b-pipe",
+    name: "Труба PEX-B",
+    category: "hydro-plast",
+    images: [hpPexB],
+    description: {
+      uz: "PEX-B tikuvsiz issiqlik va suv ta'minoti quvuri. Iliq pol tizimlari uchun.",
+      ru: "Труба PEX-B из сшитого полиэтилена. Для систем тёплого пола и водоснабжения."
+    },
+    specs: [
+      { label: { uz: "Ø16", ru: "Ø16" }, value: "200m / 112 06 0016 / 8 060 so'm" },
+      { label: { uz: "Material", ru: "Материал" }, value: "PEX-B" }
+    ]
+  },
+  {
+    id: "hp-pe-rt-pipe",
+    name: "Труба PE-RT",
+    category: "hydro-plast",
+    images: [hpPeRt],
+    description: {
+      uz: "PE-RT quvuri. Iliq pol va isitish tizimlari uchun moslashuvchan quvur.",
+      ru: "Труба PE-RT. Гибкая труба для тёплого пола и систем отопления."
+    },
+    specs: [
+      { label: { uz: "Ø16", ru: "Ø16" }, value: "200m / 112 05 0016 / 5 530 so'm" },
+      { label: { uz: "Material", ru: "Материал" }, value: "PE-RT" }
+    ]
+  },
+
   {
     id: "ppr-composite-pn20",
     name: "PP-R Труба Композит PN 20 ГВС",
