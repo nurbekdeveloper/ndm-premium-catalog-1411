@@ -6,6 +6,11 @@ import hydroPlastElbow90 from "@/assets/products/hydro-plast-elbow-90.jpg";
 import hydroPlastCompositePn20 from "@/assets/products/hydro-plast-composite-pn20.jpg";
 import hydroPlastPprPn10 from "@/assets/products/hydro-plast-ppr-pn10.jpg";
 import hydroPlastPprPn16 from "@/assets/products/hydro-plast-ppr-pn16.jpg";
+import hpPprPn16New from "@/assets/products/hydroplast-ppr-pn16.png";
+import hpPprPn20New from "@/assets/products/hydroplast-ppr-pn20.png";
+import hpPprClassTNew from "@/assets/products/hydroplast-ppr-class-t.png";
+import hpPprPn20GvsNew from "@/assets/products/hydroplast-ppr-pn20-gvs.png";
+import hpPprPn10New from "@/assets/products/hydroplast-ppr-pn10.png";
 import hydroPlastHalfElbow45 from "@/assets/products/hydro-plast-half-elbow-45.jpg";
 import hydroPlastTee from "@/assets/products/hydro-plast-tee.jpg";
 
@@ -6857,18 +6862,18 @@ export const products: Product[] = [
     id: "ppr-composite-pn20",
     name: "PP-R Труба Композит PN 20 ГВС",
     category: "hydro-plast",
-    images: [hydroPlastCompositePn20],
+    images: [hpPprPn20GvsNew],
     description: {
-      uz: "Kompozit PP-R quvuri PN 20. Issiq suv ta'minoti uchun yuqori bosimga chidamli.",
-      ru: "Композитная труба PP-R PN 20. Высокое давление для горячего водоснабжения."
+      uz: "Kompozit PP-R quvuri PN 20 issiq suv ta'minoti (ГВС) uchun. Yuqori bosimga chidamli.",
+      ru: "Труба PP-R композит PN 20 ГВС для горячего водоснабжения. Устойчивость к высокому давлению."
     },
     specs: [
-      { label: { uz: "Diametr Ø20", ru: "Диаметр Ø20" }, value: "100m / HPK2001" },
-      { label: { uz: "Diametr Ø25", ru: "Диаметр Ø25" }, value: "100m / HPK2002" },
-      { label: { uz: "Diametr Ø32", ru: "Диаметр Ø32" }, value: "60m / HPK2003" },
-      { label: { uz: "Diametr Ø40", ru: "Диаметр Ø40" }, value: "40m / HPK2004" },
-      { label: { uz: "Diametr Ø50", ru: "Диаметр Ø50" }, value: "24m / HPK2005" },
-      { label: { uz: "Diametr Ø63", ru: "Диаметр Ø63" }, value: "16m / HPK2006" },
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "100m / 112 04 2020 / 8 410 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "100m / 112 04 2025 / 12 895 so'm" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "60m / 112 04 2032 / 21 110 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "40m / 112 04 2040 / 31 450 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "24m / 112 04 2050 / 49 640 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "16m / 112 04 2063 / 78 675 so'm" },
       { label: { uz: "Bosim", ru: "Давление" }, value: "PN 20" },
       { label: { uz: "Turi", ru: "Тип" }, value: "Композит ГВС" }
     ]
@@ -6877,19 +6882,19 @@ export const products: Product[] = [
     id: "ppr-pn10-hvs",
     name: "PP-R труба PN 10 ХВС",
     category: "hydro-plast",
-    images: [hydroPlastPprPn10],
+    images: [hpPprPn10New],
     description: {
       uz: "PP-R quvuri PN 10 sovuq suv ta'minoti uchun. Yuqori sifatli polipropilen.",
       ru: "Труба PP-R PN 10 для холодного водоснабжения. Высококачественный полипропилен."
     },
     specs: [
-      { label: { uz: "Diametr Ø20", ru: "Диаметр Ø20" }, value: "100m / HP1001" },
-      { label: { uz: "Diametr Ø25", ru: "Диаметр Ø25" }, value: "100m / HP1002" },
-      { label: { uz: "Diametr Ø32", ru: "Диаметр Ø32" }, value: "60m / HP1003" },
-      { label: { uz: "Diametr Ø40", ru: "Диаметр Ø40" }, value: "40m / HP1004" },
-      { label: { uz: "Diametr Ø50", ru: "Диаметр Ø50" }, value: "24m / HP1005" },
-      { label: { uz: "Diametr Ø63", ru: "Диаметр Ø63" }, value: "16m / HP1006" },
-      { label: { uz: "Diametr Ø110", ru: "Диаметр Ø110" }, value: "4m / HP1007" },
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "111 03 1020" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "111 03 1025" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "60m / 111 03 1032 / 12 955 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "40m / 111 03 1040 / 19 675 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "24m / 111 03 1050 / 30 615 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "16m / 111 03 1063 / 49 100 so'm" },
+      { label: { uz: "Ø110", ru: "Ø110" }, value: "4m / 111 03 1110 / 156 630 so'm" },
       { label: { uz: "Bosim", ru: "Давление" }, value: "PN 10" },
       { label: { uz: "Turi", ru: "Тип" }, value: "ХВС" }
     ]
@@ -6898,20 +6903,56 @@ export const products: Product[] = [
     id: "ppr-pn16-hvs",
     name: "PP-R труба PN 16 ХВС",
     category: "hydro-plast",
-    images: [hydroPlastPprPn16],
+    images: [hpPprPn16New],
     description: {
       uz: "PP-R quvuri PN 16 sovuq suv ta'minoti uchun. Yuqori bosimga chidamli.",
       ru: "Труба PP-R PN 16 для холодного водоснабжения. Устойчивость к высокому давлению."
     },
     specs: [
-      { label: { uz: "Diametr Ø20", ru: "Диаметр Ø20" }, value: "100m / HP1601" },
-      { label: { uz: "Diametr Ø25", ru: "Диаметр Ø25" }, value: "100m / HP1602" },
-      { label: { uz: "Diametr Ø32", ru: "Диаметр Ø32" }, value: "60m / HP1603" },
-      { label: { uz: "Diametr Ø40", ru: "Диаметр Ø40" }, value: "40m / HP1604" },
-      { label: { uz: "Diametr Ø50", ru: "Диаметр Ø50" }, value: "24m / HP1605" },
-      { label: { uz: "Diametr Ø63", ru: "Диаметр Ø63" }, value: "16m / HP1606" },
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "100m / 111 01 1620 / 7 015 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "100m / 111 01 1625 / 10 820 so'm" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "60m / 111 01 1632 / 17 615 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "40m / 111 01 1640 / 26 485 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "24m / 111 01 1650 / 40 365 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "16m / 111 01 1663 / 63 015 so'm" },
       { label: { uz: "Bosim", ru: "Давление" }, value: "PN 16" },
       { label: { uz: "Turi", ru: "Тип" }, value: "ХВС" }
+    ]
+  },
+  {
+    id: "ppr-pn20-hvs",
+    name: "PP-R труба PN 20 ХВС",
+    category: "hydro-plast",
+    images: [hpPprPn20New],
+    description: {
+      uz: "PP-R quvuri PN 20 sovuq suv ta'minoti uchun. Yuqori bosimga chidamli polipropilen quvur.",
+      ru: "Труба PP-R PN 20 для холодного водоснабжения. Полипропиленовая труба повышенной прочности."
+    },
+    specs: [
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "100m / 111 02 2020 / 7 775 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "100m / 111 02 2025 / 11 930 so'm" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "60m / 111 02 2032 / 19 880 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "40m / 111 02 2040 / 30 000 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "24m / 111 02 2050 / 45 665 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "16m / 111 02 2063 / 75 785 so'm" },
+      { label: { uz: "Bosim", ru: "Давление" }, value: "PN 20" },
+      { label: { uz: "Turi", ru: "Тип" }, value: "ХВС" }
+    ]
+  },
+  {
+    id: "ppr-class-t",
+    name: "Полипропиленовая труба PP-R Class T",
+    category: "hydro-plast",
+    images: [hpPprClassTNew],
+    description: {
+      uz: "Katta diametrli polipropilen PP-R Class T quvuri. Sanoat va magistrallar tizimlari uchun.",
+      ru: "Полипропиленовая труба PP-R Class T большого диаметра. Для промышленных и магистральных систем."
+    },
+    specs: [
+      { label: { uz: "Ø75", ru: "Ø75" }, value: "12m / 111 10 1075 / 59 810 so'm" },
+      { label: { uz: "Ø90", ru: "Ø90" }, value: "8m / 111 10 1090 / 86 810 so'm" },
+      { label: { uz: "Ø110", ru: "Ø110" }, value: "8m / 111 10 0110 / 137 180 so'm" },
+      { label: { uz: "Turi", ru: "Тип" }, value: "Class T" }
     ]
   },
   {
