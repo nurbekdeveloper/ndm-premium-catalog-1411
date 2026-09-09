@@ -20,6 +20,11 @@ import hpCoupling from "@/assets/products/hp-coupling.png";
 import hpTee from "@/assets/products/hp-tee.png";
 import hpTeeReducing from "@/assets/products/hp-tee-reducing.png";
 import hpClip from "@/assets/products/hp-clip.png";
+import hpObvodMostik from "@/assets/products/hp-obvod-mostik.png";
+import hpObvodKrestovina from "@/assets/products/hp-obvod-krestovina.png";
+import hpTroynikUglovoy from "@/assets/products/hp-troynik-uglovoy.png";
+import hpOtvodUglovoyPraviy from "@/assets/products/hp-otvod-uglovoy-praviy.png";
+import hpNakidnoyAdaptor from "@/assets/products/hp-nakidnoy-adaptor.png";
 
 // Product images - Shimge
 import shimgeXps20 from "@/assets/products/shimge-xps20-4-130b.png";
