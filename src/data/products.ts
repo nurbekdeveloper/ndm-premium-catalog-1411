@@ -10,6 +10,11 @@ import hpPprPn20GvsNew from "@/assets/products/hydroplast-ppr-pn20-gvs.png";
 import hpPprPn10New from "@/assets/products/hydroplast-ppr-pn10.png";
 import hydroPlastHalfElbow45 from "@/assets/products/hydro-plast-half-elbow-45.jpg";
 import hydroPlastTee from "@/assets/products/hydro-plast-tee.jpg";
+import hpElbow90New from "@/assets/products/hp-elbow-90-new.png";
+import hpHalfElbow45New from "@/assets/products/hp-half-elbow-45-new.png";
+import hpReducer from "@/assets/products/hp-reducer.png";
+import hpPexB from "@/assets/products/hp-pex-b.png";
+import hpPeRt from "@/assets/products/hp-pe-rt.png";
 
 // Product images - Shimge
 import shimgeXps20 from "@/assets/products/shimge-xps20-4-130b.png";
@@ -7011,18 +7016,18 @@ export const products: Product[] = [
     id: "ppr-half-elbow-45",
     name: "Полуотвод 45 градусов",
     category: "hydro-plast",
-    images: [hydroPlastHalfElbow45],
+    images: [hpHalfElbow45New],
     description: {
       uz: "Polipropilen 45 graduslik yarim burilish. Quvur tizimlarini buklash uchun.",
       ru: "Полуотвод 45 градусов из полипропилена. Для изгиба трубопроводных систем."
     },
     specs: [
-      { label: { uz: "Diametr Ø20", ru: "Диаметр Ø20" }, value: "500m / HPF0301" },
-      { label: { uz: "Diametr Ø25", ru: "Диаметр Ø25" }, value: "250m / HPF0302" },
-      { label: { uz: "Diametr Ø32", ru: "Диаметр Ø32" }, value: "160m / HPF0303" },
-      { label: { uz: "Diametr Ø40", ru: "Диаметр Ø40" }, value: "80m / HPF0304" },
-      { label: { uz: "Diametr Ø50", ru: "Диаметр Ø50" }, value: "50m / HPF0305" },
-      { label: { uz: "Diametr Ø63", ru: "Диаметр Ø63" }, value: "30m / HPF0306" }
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "500 dona (100x5) / 113 04 0020 / 870 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "250 dona (50x5) / 113 04 0025 / 1 435 so'm" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "160 dona (40x4) / 113 04 0032 / 2 280 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "80 dona (20x4) / 113 04 0040 / 3 555 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "50 dona (10x5) / 113 04 0050 / 6 145 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "30 dona (5x4) / 113 04 0063 / 10 605 so'm" }
     ]
   },
   {
