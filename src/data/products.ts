@@ -15,6 +15,11 @@ import hpHalfElbow45New from "@/assets/products/hp-half-elbow-45-new.png";
 import hpReducer from "@/assets/products/hp-reducer.png";
 import hpPexB from "@/assets/products/hp-pex-b.png";
 import hpPeRt from "@/assets/products/hp-pe-rt.png";
+import hpPertAlPert from "@/assets/products/hp-pert-al-pert.png";
+import hpCoupling from "@/assets/products/hp-coupling.png";
+import hpTee from "@/assets/products/hp-tee.png";
+import hpTeeReducing from "@/assets/products/hp-tee-reducing.png";
+import hpClip from "@/assets/products/hp-clip.png";
 
 // Product images - Shimge
 import shimgeXps20 from "@/assets/products/shimge-xps20-4-130b.png";
@@ -6914,6 +6919,101 @@ export const products: Product[] = [
       { label: { uz: "Material", ru: "Материал" }, value: "PE-RT" }
     ]
   },
+  {
+    id: "hp-pert-al-pert-pipe",
+    name: "Труба PERT-AL-PERT",
+    category: "hydro-plast",
+    images: [hpPertAlPert],
+    description: {
+      uz: "PERT-AL-PERT metall-plastik quvuri — alyuminiy qatlamli, egiluvchan va mustahkam. Isitish va suv ta'minoti uchun.",
+      ru: "Металлопластиковая труба PERT-AL-PERT — с алюминиевым слоем, гибкая и прочная. Для отопления и водоснабжения."
+    },
+    specs: [
+      { label: { uz: "Ø16", ru: "Ø16" }, value: "200m / 112 070 0016 / 8 260 so'm" },
+      { label: { uz: "Material", ru: "Материал" }, value: "PERT-AL-PERT" }
+    ]
+  },
+  {
+    id: "hp-mufta",
+    name: "Муфта",
+    category: "hydro-plast",
+    images: [hpCoupling],
+    description: {
+      uz: "Hydro Plast mufta — bir xil diametrli quvurlarni ulash uchun PP-R fiting.",
+      ru: "Муфта Hydro Plast — PP-R фитинг для соединения труб одинакового диаметра."
+    },
+    specs: [
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "600 dona (150x4) / 113 01 0020 / 735 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "300 dona (75x4) / 113 01 0025 / 1 015 so'm" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "200 dona (50x4) / 113 01 0032 / 1 930 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "125 dona (25x4) / 113 01 0040 / 3 195 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "75 dona (15x5) / 113 01 0050 / 5 425 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "40 dona (10x4) / 113 01 0063 / 10 245 so'm" }
+    ]
+  },
+  {
+    id: "hp-troynik",
+    name: "Тройник",
+    category: "hydro-plast",
+    images: [hpTee],
+    description: {
+      uz: "Hydro Plast troynik — bir xil diametrli quvurlarni tarmoqlash uchun PP-R fiting.",
+      ru: "Тройник Hydro Plast — PP-R фитинг для разветвления труб одинакового диаметра."
+    },
+    specs: [
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "300 dona (75x4) / 113 05 0020 / 1 350 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "160 dona (40x4) / 113 05 0025 / 2 075 so'm" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "100 dona (20x5) / 113 05 0032 / 3 495 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "50 dona (10x5) / 113 05 0040 / 6 145 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "30 dona (6x5) / 113 05 0050 / 10 245 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "16 dona (4x4) / 113 05 0063 / 20 120 so'm" }
+    ]
+  },
+  {
+    id: "hp-troynik-perehodnik",
+    name: "Тройник переходник",
+    category: "hydro-plast",
+    images: [hpTeeReducing],
+    description: {
+      uz: "Hydro Plast o'tish troynigi — har xil diametrli quvurlarni tarmoqlash uchun PP-R fiting.",
+      ru: "Тройник переходник Hydro Plast — PP-R фитинг для разветвления труб разного диаметра."
+    },
+    specs: [
+      { label: { uz: "Ø25/20/25", ru: "Ø25/20/25" }, value: "200 dona (50x4) / 113 14 2520 / 1 930 so'm" },
+      { label: { uz: "Ø32/20/32", ru: "Ø32/20/32" }, value: "125 dona (25x5) / 113 14 3220 / 2 895 so'm" },
+      { label: { uz: "Ø32/25/32", ru: "Ø32/25/32" }, value: "100 dona (25x4) / 113 14 3225 / 3 135 so'm" },
+      { label: { uz: "Ø40/20/40", ru: "Ø40/20/40" }, value: "80 dona (20x4) / 113 14 4020 / 3 980 so'm" },
+      { label: { uz: "Ø40/25/40", ru: "Ø40/25/40" }, value: "75 dona (15x5) / 113 14 4025 / 4 700 so'm" },
+      { label: { uz: "Ø40/32/40", ru: "Ø40/32/40" }, value: "60 dona (15x4) / 113 14 4032 / 5 185 so'm" },
+      { label: { uz: "Ø50/20/50", ru: "Ø50/20/50" }, value: "50 dona (10x5) / 113 14 5020 / 6 390 so'm" },
+      { label: { uz: "Ø50/25/50", ru: "Ø50/25/50" }, value: "50 dona (10x5) / 113 14 5025 / 6 630 so'm" },
+      { label: { uz: "Ø50/32/50", ru: "Ø50/32/50" }, value: "40 dona (10x4) / 113 14 5032 / 7 470 so'm" },
+      { label: { uz: "Ø50/40/50", ru: "Ø50/40/50" }, value: "30 dona (10x3) / 113 14 5040 / 8 315 so'm" },
+      { label: { uz: "Ø63/25/63", ru: "Ø63/25/63" }, value: "113 14 6325" },
+      { label: { uz: "Ø63/32/63", ru: "Ø63/32/63" }, value: "24 dona (6x4) / 113 14 6332 / 12 892 so'm" },
+      { label: { uz: "Ø63/40/63", ru: "Ø63/40/63" }, value: "24 dona (6x4) / 113 14 6340 / 13 980 so'm" },
+      { label: { uz: "Ø63/50/63", ru: "Ø63/50/63" }, value: "20 dona (4x5) / 113 14 6350 / 17 590 so'm" }
+    ]
+  },
+  {
+    id: "hp-klipsa",
+    name: "Клипса",
+    category: "hydro-plast",
+    images: [hpClip],
+    description: {
+      uz: "Hydro Plast klipsa — quvurlarni devorga mahkamlash uchun. Ø40–Ø63 o'lchamlar o'pchich bilan.",
+      ru: "Клипса Hydro Plast — для крепления труб к стене. Ø40–Ø63 с уплотнителем."
+    },
+    specs: [
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "800 dona (200x4) / 113 09 0020 / 356 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "600 dona (150x4) / 113 09 0025 / 446 so'm" },
+      { label: { uz: "Ø32", ru: "Ø32" }, value: "500 dona (100x5) / 113 09 0032 / 580 so'm" },
+      { label: { uz: "Ø40", ru: "Ø40" }, value: "250 dona (50x5) / 113 09 0040 / 845 so'm" },
+      { label: { uz: "Ø50", ru: "Ø50" }, value: "150 dona (25x6) / 113 09 0050 / 1 435 so'm" },
+      { label: { uz: "Ø63", ru: "Ø63" }, value: "100 dona (25x4) / 113 09 0063 / 2 530 so'm" }
+    ]
+  },
+
 
   {
     id: "ppr-composite-pn20",
