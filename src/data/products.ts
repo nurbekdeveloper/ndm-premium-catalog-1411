@@ -21,6 +21,11 @@ import hpTee from "@/assets/products/hp-tee.png";
 import hpTeeReducing from "@/assets/products/hp-tee-reducing.png";
 import hpClip from "@/assets/products/hp-clip.png";
 import hpObvodMostik from "@/assets/products/hp-obvod-mostik.png";
+import hpAdapterVnrGold1 from "@/assets/products/hp-adapter-vnr-gold-1.png";
+import hpAdapterVnrGold2 from "@/assets/products/hp-adapter-vnr-gold-2.png";
+import hpRazdvizhnoyAdapterGold from "@/assets/products/hp-razdvizhnoy-adapter-gold.png";
+import hpRakorAmerikanka1 from "@/assets/products/hp-rakor-amerikanka-1.png";
+import hpRakorAmerikanka2 from "@/assets/products/hp-rakor-amerikanka-2.png";
 import hpObvodKrestovina from "@/assets/products/hp-obvod-krestovina.png";
 import hpTroynikUglovoy from "@/assets/products/hp-troynik-uglovoy.png";
 import hpOtvodUglovoyPraviy from "@/assets/products/hp-otvod-uglovoy-praviy.png";
@@ -7016,6 +7021,83 @@ export const products: Product[] = [
       { label: { uz: "Ø40", ru: "Ø40" }, value: "250 dona (50x5) / 113 09 0040 / 845 so'm" },
       { label: { uz: "Ø50", ru: "Ø50" }, value: "150 dona (25x6) / 113 09 0050 / 1 435 so'm" },
       { label: { uz: "Ø63", ru: "Ø63" }, value: "100 dona (25x4) / 113 09 0063 / 2 530 so'm" }
+    ]
+  },
+  {
+    id: "hp-adapter-vnr-gold-small",
+    name: "Адаптер с вн/р GOLD",
+    category: "hydro-plast",
+    images: [hpAdapterVnrGold1],
+    description: {
+      uz: "Hydro Plast GOLD ichki rezbali adapter — latun ichki rezba bilan (Ø20–Ø32).",
+      ru: "Адаптер с внутренней резьбой GOLD Hydro Plast — с латунной вставкой (Ø20–Ø32)."
+    },
+    specs: [
+      { label: { uz: "Ø20x1/2\"", ru: "Ø20x1/2\"" }, value: "150 dona (50x3) / 113 22 2015 / 9 400 so'm" },
+      { label: { uz: "Ø25x1/2\"", ru: "Ø25x1/2\"" }, value: "120 dona (40x3) / 113 22 2515 / 9 520 so'm" },
+      { label: { uz: "Ø25x3/4\"", ru: "Ø25x3/4\"" }, value: "100 dona (25x4) / 113 22 2520 / 12 895 so'm" },
+      { label: { uz: "Ø32x1\"", ru: "Ø32x1\"" }, value: "60 dona (15x4) / 113 22 3225 / 21 570 so'm" }
+    ]
+  },
+  {
+    id: "hp-adapter-vnr-gold-large",
+    name: "Адаптер с вн/р GOLD (Ø32–Ø63)",
+    category: "hydro-plast",
+    images: [hpAdapterVnrGold2],
+    description: {
+      uz: "Hydro Plast GOLD ichki rezbali adapter — katta o'lchamlar (Ø32–Ø63).",
+      ru: "Адаптер с внутренней резьбой GOLD Hydro Plast — большие размеры (Ø32–Ø63)."
+    },
+    specs: [
+      { label: { uz: "Ø32x3/4\"", ru: "Ø32x3/4\"" }, value: "100 dona (25x4) / 113 22 3220 / 14 820 so'm" },
+      { label: { uz: "Ø40x1/4\"", ru: "Ø40x1/4\"" }, value: "30 dona (10x3) / 113 22 4032 / 40 845 so'm" },
+      { label: { uz: "Ø50x1-1/2\"", ru: "Ø50x1-1/2\"" }, value: "30 dona (10x3) / 113 22 5040 / 59 760 so'm" },
+      { label: { uz: "Ø63x2\"", ru: "Ø63x2\"" }, value: "15 dona (5x3) / 113 22 6350 / 93 855 so'm" }
+    ]
+  },
+  {
+    id: "hp-razdvizhnoy-adapter-gold",
+    name: "Раздвижной адаптор GOLD",
+    category: "hydro-plast",
+    images: [hpRazdvizhnoyAdapterGold],
+    description: {
+      uz: "Hydro Plast GOLD suriladigan adapter — latunli ulagich.",
+      ru: "Раздвижной адаптор GOLD Hydro Plast — с латунным соединением."
+    },
+    specs: [
+      { label: { uz: "Ø25x3/4\"", ru: "Ø25x3/4\"" }, value: "40 dona / 113 55 2520 / 46 870 so'm" }
+    ]
+  },
+  {
+    id: "hp-rakor-amerikanka-small",
+    name: "Ракор (Американка) с вн/р GOLD",
+    category: "hydro-plast",
+    images: [hpRakorAmerikanka1],
+    description: {
+      uz: "Hydro Plast amerikanka rakor — ichki rezbali, latunli (Ø20–Ø32).",
+      ru: "Ракор (американка) с внутренней резьбой GOLD Hydro Plast (Ø20–Ø32)."
+    },
+    specs: [
+      { label: { uz: "Ø20x1/2\"", ru: "Ø20x1/2\"" }, value: "200 dona (50x4) / 113 24 2015 / 19 220 so'm" },
+      { label: { uz: "Ø25x1/2\"", ru: "Ø25x1/2\"" }, value: "120 dona (30x4) / 113 24 2515 / 33 615 so'm" },
+      { label: { uz: "Ø25x3/4\"", ru: "Ø25x3/4\"" }, value: "125 dona (25x5) / 113 24 2520 / 32 410 so'm" },
+      { label: { uz: "Ø25x1\"", ru: "Ø25x1\"" }, value: "100 dona (25x4) / 113 24 2525 / 36 025 so'm" },
+      { label: { uz: "Ø32x1\"", ru: "Ø32x1\"" }, value: "80 dona (20x4) / 113 24 3225 / 44 460 so'm" }
+    ]
+  },
+  {
+    id: "hp-rakor-amerikanka-large",
+    name: "Ракор (Американка) с вн/р GOLD (Ø40–Ø63)",
+    category: "hydro-plast",
+    images: [hpRakorAmerikanka2],
+    description: {
+      uz: "Hydro Plast amerikanka rakor — ichki rezbali, katta o'lchamlar (Ø40–Ø63).",
+      ru: "Ракор (американка) с внутренней резьбой GOLD Hydro Plast — большие размеры (Ø40–Ø63)."
+    },
+    specs: [
+      { label: { uz: "Ø40x1/4\"", ru: "Ø40x1/4\"" }, value: "50 dona (10x5) / 113 24 4032 / 58 795 so'm" },
+      { label: { uz: "Ø50x1-1/2\"", ru: "Ø50x1-1/2\"" }, value: "30 dona (5x6) / 113 24 5040 / 95 060 so'm" },
+      { label: { uz: "Ø63x2\"", ru: "Ø63x2\"" }, value: "20 dona (5x4) / 113 24 6350 / 159 040 so'm" }
     ]
   },
   {
