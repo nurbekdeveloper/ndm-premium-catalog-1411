@@ -10,6 +10,11 @@ import hpPprPn20GvsNew from "@/assets/products/hydroplast-ppr-pn20-gvs.png";
 import hpPprPn10New from "@/assets/products/hydroplast-ppr-pn10.png";
 import hydroPlastHalfElbow45 from "@/assets/products/hydro-plast-half-elbow-45.jpg";
 import hydroPlastTee from "@/assets/products/hydro-plast-tee.jpg";
+import hpElbow90New from "@/assets/products/hp-elbow-90-new.png";
+import hpHalfElbow45New from "@/assets/products/hp-half-elbow-45-new.png";
+import hpReducer from "@/assets/products/hp-reducer.png";
+import hpPexB from "@/assets/products/hp-pex-b.png";
+import hpPeRt from "@/assets/products/hp-pe-rt.png";
 
 // Product images - Shimge
 import shimgeXps20 from "@/assets/products/shimge-xps20-4-130b.png";
