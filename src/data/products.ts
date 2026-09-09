@@ -20,6 +20,11 @@ import hpCoupling from "@/assets/products/hp-coupling.png";
 import hpTee from "@/assets/products/hp-tee.png";
 import hpTeeReducing from "@/assets/products/hp-tee-reducing.png";
 import hpClip from "@/assets/products/hp-clip.png";
+import hpObvodMostik from "@/assets/products/hp-obvod-mostik.png";
+import hpObvodKrestovina from "@/assets/products/hp-obvod-krestovina.png";
+import hpTroynikUglovoy from "@/assets/products/hp-troynik-uglovoy.png";
+import hpOtvodUglovoyPraviy from "@/assets/products/hp-otvod-uglovoy-praviy.png";
+import hpNakidnoyAdaptor from "@/assets/products/hp-nakidnoy-adaptor.png";
 
 // Product images - Shimge
 import shimgeXps20 from "@/assets/products/shimge-xps20-4-130b.png";
@@ -7013,6 +7018,78 @@ export const products: Product[] = [
       { label: { uz: "Ø63", ru: "Ø63" }, value: "100 dona (25x4) / 113 09 0063 / 2 530 so'm" }
     ]
   },
+  {
+    id: "hp-obvod-mostik",
+    name: "Обвод (мостик)",
+    category: "hydro-plast",
+    images: [hpObvodMostik],
+    description: {
+      uz: "Hydro Plast obvod (ko'prik) — quvurlar kesishgan joyda o'tkazish uchun.",
+      ru: "Обвод (мостик) Hydro Plast — для обхода пересекающихся труб."
+    },
+    specs: [
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "100 dona (25x4) / 113 15 0020 / 2 400 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "60 dona (20x3) / 113 15 0025 / 3 520 so'm" }
+    ]
+  },
+  {
+    id: "hp-obvod-krestovina",
+    name: "Обвод крестовина",
+    category: "hydro-plast",
+    images: [hpObvodKrestovina],
+    description: {
+      uz: "Hydro Plast krestovina obvod — to'rt tomonlama ulash uchun.",
+      ru: "Обвод крестовина Hydro Plast — для четырёхстороннего соединения."
+    },
+    specs: [
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "160 dona (40x4) / 113 16 0020 / 2 195 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "100 dona (25x4) / 113 16 0025 / 3 280 so'm" }
+    ]
+  },
+  {
+    id: "hp-troynik-uglovoy",
+    name: "Тройник угловой",
+    category: "hydro-plast",
+    images: [hpTroynikUglovoy],
+    description: {
+      uz: "Hydro Plast burchakli troynik — burchakda uch tomonlama ulash uchun.",
+      ru: "Тройник угловой Hydro Plast — для трёхстороннего соединения в углу."
+    },
+    specs: [
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "250 dona (50x5) / 113 07 0020 / 1 745 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "160 dona (40x4) / 113 07 0025 / 2 280 so'm" }
+    ]
+  },
+  {
+    id: "hp-otvod-uglovoy-praviy",
+    name: "Отвод угловой правый",
+    category: "hydro-plast",
+    images: [hpOtvodUglovoyPraviy],
+    description: {
+      uz: "Hydro Plast o'ng burchakli otvod — quvur yo'nalishini burish uchun.",
+      ru: "Отвод угловой правый Hydro Plast — для поворота трубопровода."
+    },
+    specs: [
+      { label: { uz: "Ø20", ru: "Ø20" }, value: "160 dona (40x4) / 113 542 020 / 2 655 so'm" },
+      { label: { uz: "Ø25", ru: "Ø25" }, value: "100 dona (25x4) / 113 542 025 / 3 735 so'm" }
+    ]
+  },
+  {
+    id: "hp-nakidnoy-adaptor",
+    name: "Накидной адаптор",
+    category: "hydro-plast",
+    images: [hpNakidnoyAdaptor],
+    description: {
+      uz: "Hydro Plast nakidnoy adaptor — latunli gaykali ulagich.",
+      ru: "Накидной адаптор Hydro Plast — с латунной накидной гайкой."
+    },
+    specs: [
+      { label: { uz: "Ø40x1 1/4\"", ru: "Ø40x1 1/4\"" }, value: "30 dona / 113 57 4032 / 69 380 so'm" },
+      { label: { uz: "Ø40x1 1/2\"", ru: "Ø40x1 1/2\"" }, value: "30 dona / 113 57 4040 / 85 880 so'm" },
+      { label: { uz: "Ø50x1 1/2\"", ru: "Ø50x1 1/2\"" }, value: "24 dona / 113 57 5040 / 89 330 so'm" }
+    ]
+  },
+
 
 
   {
