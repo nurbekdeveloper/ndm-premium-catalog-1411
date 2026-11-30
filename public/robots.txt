@@ -24,4 +24,5 @@ Crawl-delay: 1
 
 # Disallow admin or internal pages (if any in future)
 Disallow: /admin/
+Disallow: /bg-remover
 Disallow: /*.json$
