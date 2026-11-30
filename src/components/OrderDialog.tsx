@@ -48,11 +48,13 @@ const OrderDialog = ({ productName, className, variant = "default", size = "defa
     e.preventDefault();
     
     try {
-      orderSchema.parse(formData);
+      // "+998 90 123-45-67" kabi yozilgan raqamni ham qabul qilamiz
+      const data = { ...formData, phone: formData.phone.replace(/[\s\-()]/g, "") };
+      orderSchema.parse(data);
       
       const { error } = await sendToTelegram({
           type: 'order',
-          data: formData
+          data
       });
 
       if (error) throw error;
