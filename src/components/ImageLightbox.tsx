@@ -25,15 +25,17 @@ const ImageLightbox = ({ images, initialIndex = 0, isOpen, onClose }: ImageLight
       if (e.key === "Escape") {
         onClose();
       } else if (e.key === "ArrowLeft") {
-        handlePrevious();
+        setCurrentIndex((prev) => (prev > 0 ? prev - 1 : images.length - 1));
+        setZoom(1);
       } else if (e.key === "ArrowRight") {
-        handleNext();
+        setCurrentIndex((prev) => (prev < images.length - 1 ? prev + 1 : 0));
+        setZoom(1);
       }
     };
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isOpen, currentIndex]);
+  }, [isOpen, onClose, images.length]);
 
   useEffect(() => {
     if (isOpen) {

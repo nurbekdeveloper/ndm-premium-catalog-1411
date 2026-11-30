@@ -3,15 +3,20 @@ import { products, categories } from "@/data/products";
 import ProductCard from "@/components/ProductCard";
 import ProductSearch from "@/components/ProductSearch";
 import SEO from "@/components/SEO";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { useLocation } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+// Bir vaqtda ko'rsatiladigan mahsulotlar soni (yuzlab kartani birdan chizmaslik uchun)
+const PAGE_SIZE = 24;
 
 const Catalog = () => {
   const { language, t } = useLanguage();
   const location = useLocation();
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   // Check if there's a category in the navigation state
   useEffect(() => {
@@ -20,20 +25,28 @@ const Catalog = () => {
     }
   }, [location.state]);
 
-  // Filter products based on search query and category
-  const filteredProducts = products.filter((product) => {
-    const matchesCategory = selectedCategory ? product.category === selectedCategory : true;
-    const matchesSearch = searchQuery ? (
-      product.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      product.description.uz.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      product.description.ru.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      product.category.toLowerCase().includes(searchQuery.toLowerCase())
-    ) : true;
-    
-    return matchesCategory && matchesSearch;
-  });
+  // Kategoriya yoki qidiruv o'zgarsa, ro'yxat boshidan ko'rsatiladi
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [selectedCategory, searchQuery]);
 
-  const categoryProducts = selectedCategory ? filteredProducts : [];
+  // Filter products based on search query and category
+  const categoryProducts = useMemo(() => {
+    if (!selectedCategory) return [];
+    const query = searchQuery.trim().toLowerCase();
+    return products.filter((product) => {
+      if (product.category !== selectedCategory) return false;
+      if (!query) return true;
+      return (
+        product.name.toLowerCase().includes(query) ||
+        product.description.uz.toLowerCase().includes(query) ||
+        product.description.ru.toLowerCase().includes(query) ||
+        product.category.toLowerCase().includes(query)
+      );
+    });
+  }, [selectedCategory, searchQuery]);
+
+  const visibleProducts = categoryProducts.slice(0, visibleCount);
 
   return (
     <>
@@ -137,11 +150,27 @@ const Catalog = () => {
               </div>
 
               {categoryProducts.length > 0 ? (
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  {categoryProducts.map((product) => (
-                    <ProductCard key={product.id} product={product} />
-                  ))}
-                </div>
+                <>
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {visibleProducts.map((product) => (
+                      <ProductCard key={product.id} product={product} />
+                    ))}
+                  </div>
+                  {visibleCount < categoryProducts.length && (
+                    <div className="mt-10 flex flex-col items-center gap-2">
+                      <Button
+                        size="lg"
+                        variant="outline"
+                        onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
+                      >
+                        {t("Yana ko'rsatish", "Показать ещё")}
+                      </Button>
+                      <p className="text-sm text-muted-foreground">
+                        {visibleProducts.length} / {categoryProducts.length}
+                      </p>
+                    </div>
+                  )}
+                </>
               ) : (
                 <div className="text-center py-16">
                   <div className="w-32 h-32 mx-auto mb-6 opacity-30">

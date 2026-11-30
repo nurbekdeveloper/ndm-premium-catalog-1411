@@ -7,7 +7,7 @@ import { Button } from "./ui/button";
 import { Badge } from "./ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "./ui/select";
 import Cart from "./Cart";
-import ndmLogo from "@/assets/ndm-logo.png";
+import ndmLogo from "@/assets/ndm-logo.webp";
 
 const Header = () => {
   const { language, setLanguage, t } = useLanguage();

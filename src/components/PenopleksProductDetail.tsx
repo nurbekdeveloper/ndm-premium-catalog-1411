@@ -330,7 +330,7 @@ const PenopleksProductDetail = ({
               {/* Thumbnail Gallery */}
               <div className="grid grid-cols-4 gap-3 mt-4">
                 {product.images.map((img, index) => <div key={index} className={`relative aspect-square bg-secondary rounded-lg overflow-hidden cursor-pointer transition-all duration-200 ${selectedImageIndex === index ? "ring-2 ring-primary scale-105" : "hover:scale-105 opacity-70 hover:opacity-100"}`} onClick={() => setSelectedImageIndex(index)}>
-                    <img src={img} alt={`${product.name} - ${index + 1}`} className="w-full h-full object-cover" />
+                    <img src={img} alt={`${product.name} - ${index + 1}`} className="w-full h-full object-cover" loading="lazy" decoding="async" />
                   </div>)}
               </div>
             </div>

@@ -15,7 +15,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { ShoppingCart } from "lucide-react";
 import { z } from "zod";
-import { supabase } from "@/integrations/supabase/client";
+import { sendToTelegram } from "@/lib/telegram";
 
 interface OrderDialogProps {
   productName?: string;
@@ -50,11 +50,9 @@ const OrderDialog = ({ productName, className, variant = "default", size = "defa
     try {
       orderSchema.parse(formData);
       
-      const { error } = await supabase.functions.invoke('send-to-telegram', {
-        body: {
+      const { error } = await sendToTelegram({
           type: 'order',
           data: formData
-        }
       });
 
       if (error) throw error;

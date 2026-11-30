@@ -6,7 +6,7 @@ import { Minus, Plus, Trash2, ShoppingBag } from "lucide-react";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { useNavigate } from "react-router-dom";
 import { useToast } from "@/hooks/use-toast";
-import { supabase } from "@/integrations/supabase/client";
+import { sendToTelegram } from "@/lib/telegram";
 
 interface CartProps {
   isOpen: boolean;
@@ -26,8 +26,7 @@ const Cart = ({ isOpen, onClose }: CartProps) => {
 
   const handleCheckout = async () => {
     try {
-      const { error } = await supabase.functions.invoke('send-to-telegram', {
-        body: {
+      const { error } = await sendToTelegram({
           type: 'cart',
           data: {
             items: items.map(item => ({
@@ -36,7 +35,6 @@ const Cart = ({ isOpen, onClose }: CartProps) => {
             })),
             totalItems: getTotalItems()
           }
-        }
       });
 
       if (error) throw error;
@@ -99,6 +97,12 @@ const Cart = ({ isOpen, onClose }: CartProps) => {
                     <img
                       src={item.product.images[0]}
                       alt={item.product.name}
+                      loading="lazy"
+                      onError={(e) => {
+                        // Eski deploydan qolgan rasm manzili ishlamasa, zaxira rasm ko'rsatiladi
+                        e.currentTarget.onerror = null;
+                        e.currentTarget.src = "/placeholder.svg";
+                      }}
                       className="w-20 h-20 object-cover rounded cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg"
                       onClick={() => handleProductClick(item.product.id)}
                     />
