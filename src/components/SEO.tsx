@@ -15,7 +15,7 @@ const SEO = ({
   title,
   description,
   keywords,
-  image = "https://lovable.dev/opengraph-image-p98pqg.png",
+  image = "https://ndm.uz/og-image.jpg",
   url,
   type = "website",
   structuredData,

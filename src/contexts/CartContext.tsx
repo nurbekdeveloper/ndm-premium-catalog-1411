@@ -1,14 +1,51 @@
 import { createContext, useContext, useState, useEffect, ReactNode } from "react";
 import { Product } from "@/data/products";
 
+// Savatda mahsulotning faqat kerakli qismi saqlanadi (localStorage kichik bo'lishi uchun)
+type CartProduct = Pick<Product, "id" | "name" | "images" | "description">;
+
 interface CartItem {
-  product: Product;
+  product: CartProduct;
   quantity: number;
 }
 
+const STORAGE_KEY = "ndm-cart";
+
+const toCartProduct = (product: CartProduct): CartProduct => ({
+  id: product.id,
+  name: product.name,
+  images: product.images.slice(0, 1),
+  description: {
+    uz: product.description.uz.slice(0, 200),
+    ru: product.description.ru.slice(0, 200),
+  },
+});
+
+// Buzilgan yoki eski formatdagi ma'lumot butun saytni to'xtatib qo'ymasligi kerak
+const loadCart = (): CartItem[] => {
+  try {
+    const parsed: unknown = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    if (!Array.isArray(parsed)) return [];
+    return parsed
+      .filter(
+        (item): item is CartItem =>
+          !!item?.product?.id &&
+          typeof item.product.name === "string" &&
+          Array.isArray(item.product.images) &&
+          typeof item.product.description?.uz === "string" &&
+          typeof item.product.description?.ru === "string" &&
+          Number.isFinite(item.quantity) &&
+          item.quantity > 0
+      )
+      .map((item) => ({ product: toCartProduct(item.product), quantity: item.quantity }));
+  } catch {
+    return [];
+  }
+};
+
 interface CartContextType {
   items: CartItem[];
-  addToCart: (product: Product, quantity?: number) => void;
+  addToCart: (product: CartProduct, quantity?: number) => void;
   removeFromCart: (productId: string) => void;
   updateQuantity: (productId: string, quantity: number) => void;
   clearCart: () => void;
@@ -19,16 +56,17 @@ interface CartContextType {
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
 export const CartProvider = ({ children }: { children: ReactNode }) => {
-  const [items, setItems] = useState<CartItem[]>(() => {
-    const savedCart = localStorage.getItem("ndm-cart");
-    return savedCart ? JSON.parse(savedCart) : [];
-  });
+  const [items, setItems] = useState<CartItem[]>(loadCart);
 
   useEffect(() => {
-    localStorage.setItem("ndm-cart", JSON.stringify(items));
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+    } catch {
+      // localStorage to'lgan yoki yopiq bo'lsa (masalan, maxfiy rejim) — e'tiborsiz qoldiramiz
+    }
   }, [items]);
 
-  const addToCart = (product: Product, quantity: number = 1) => {
+  const addToCart = (product: CartProduct, quantity: number = 1) => {
     setItems((prevItems) => {
       const existingItem = prevItems.find((item) => item.product.id === product.id);
       if (existingItem) {
@@ -38,7 +76,7 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
             : item
         );
       }
-      return [...prevItems, { product, quantity }];
+      return [...prevItems, { product: toCartProduct(product), quantity }];
     });
   };
 

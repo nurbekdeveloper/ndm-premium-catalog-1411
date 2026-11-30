@@ -23,4 +23,16 @@ export default defineConfig(({ mode }) => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  build: {
+    rollupOptions: {
+      output: {
+        // Kutubxonalarni alohida fayllarga ajratamiz: brauzer ularni keshda saqlaydi
+        manualChunks(id) {
+          if (!id.includes("node_modules")) return;
+          if (/[\\/]node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/.test(id)) return "react";
+          if (id.includes("@radix-ui") || id.includes("lucide-react")) return "ui";
+        },
+      },
+    },
+  },
 }));

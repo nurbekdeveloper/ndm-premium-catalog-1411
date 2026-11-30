@@ -5,7 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle2, Zap, Award, FileText } from "lucide-react";
 import SEO from "@/components/SEO";
 import FAQSchema from "@/components/FAQSchema";
-import heroBg from "@/assets/hero-pipes.png";
+import heroBg from "@/assets/hero-pipes.webp";
 
 const Home = () => {
   const { t } = useLanguage();

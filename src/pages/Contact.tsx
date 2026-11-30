@@ -9,7 +9,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Mail, Phone, MapPin, Facebook, Instagram, Send } from "lucide-react";
 import { useState } from "react";
 import { z } from "zod";
-import { supabase } from "@/integrations/supabase/client";
+import { sendToTelegram } from "@/lib/telegram";
 
 const Contact = () => {
   const { language, t } = useLanguage();
@@ -28,11 +28,9 @@ const Contact = () => {
     try {
       contactSchema.parse(formData);
       
-      const { error } = await supabase.functions.invoke('send-to-telegram', {
-        body: {
+      const { error } = await sendToTelegram({
           type: 'contact',
           data: formData
-        }
       });
 
       if (error) throw error;

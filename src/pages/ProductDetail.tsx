@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useCart } from "@/contexts/CartContext";
-import { products } from "@/data/products";
+import { products, categories } from "@/data/products";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
 import ImageLightbox from "@/components/ImageLightbox";
@@ -99,16 +99,7 @@ const ProductDetail = () => {
   }
 
   // Get category name for breadcrumb
-  const categoryNames = {
-    "hydro-plast": { uz: "Hydro Plast", ru: "Hydro Plast" },
-    "shimge": { uz: "SHIMGE", ru: "SHIMGE" },
-    "penopleks": { uz: "ПЕНОПЛЕХ", ru: "ПЕНОПЛЕХ" },
-    "blesk": { uz: "BLESK", ru: "BLESK" },
-    "plastfoil": { uz: "PLASTFOIL", ru: "PLASTFOIL" },
-    "tetra-plast": { uz: "TETRA PLAST", ru: "TETRA PLAST" },
-  };
-  
-  const categoryName = categoryNames[product.category as keyof typeof categoryNames] || 
+  const categoryName = categories.find((c) => c.id === product.category)?.name ??
     { uz: product.category, ru: product.category };
 
   // Generate SEO-optimized keywords
@@ -135,6 +126,8 @@ const ProductDetail = () => {
     { uz: "Yon ko'rinish", ru: "Боковой вид" },
     { uz: "O'rnatilgan holat", ru: "Установка" }
   ];
+  const labelFor = (index: number) =>
+    imageLabels[index] ?? { uz: `Rasm ${index + 1}`, ru: `Фото ${index + 1}` };
 
   return (
     <>
@@ -314,9 +307,9 @@ const ProductDetail = () => {
 
                 {/* Categories */}
                 <div className="pt-2">
-                  <p className="text-sm font-semibold mb-2">Categories</p>
+                  <p className="text-sm font-semibold mb-2">{t("Kategoriya", "Категория")}</p>
                   <p className="text-sm text-muted-foreground">
-                    {t("Polipropilen quvurlar", "Трубы из полипропилена")}
+                    {language === "uz" ? categoryName.uz : categoryName.ru}
                   </p>
                 </div>
 
@@ -366,7 +359,7 @@ const ProductDetail = () => {
               >
                 <img
                   src={product.images[selectedImageIndex]}
-                  alt={`${product.name} - ${language === "uz" ? imageLabels[selectedImageIndex].uz : imageLabels[selectedImageIndex].ru} | ${language === "uz" ? categoryName.uz : categoryName.ru} | NDM.uz`}
+                  alt={`${product.name} - ${language === "uz" ? labelFor(selectedImageIndex).uz : labelFor(selectedImageIndex).ru} | ${language === "uz" ? categoryName.uz : categoryName.ru} | NDM.uz`}
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                   loading="eager"
                   fetchPriority="high"
@@ -378,7 +371,7 @@ const ProductDetail = () => {
                 </div>
                 <div className="absolute bottom-4 left-4 right-4 bg-background/90 backdrop-blur-sm px-4 py-2 rounded-lg">
                   <p className="text-sm font-medium text-center">
-                    {language === "uz" ? imageLabels[selectedImageIndex].uz : imageLabels[selectedImageIndex].ru}
+                    {language === "uz" ? labelFor(selectedImageIndex).uz : labelFor(selectedImageIndex).ru}
                   </p>
                 </div>
               </div>
@@ -397,13 +390,14 @@ const ProductDetail = () => {
                   >
                     <img
                       src={img}
-                      alt={`${product.name} - ${language === "uz" ? imageLabels[index].uz : imageLabels[index].ru} | ${language === "uz" ? categoryName.uz : categoryName.ru} | NDM.uz`}
+                      alt={`${product.name} - ${language === "uz" ? labelFor(index).uz : labelFor(index).ru} | ${language === "uz" ? categoryName.uz : categoryName.ru} | NDM.uz`}
                       className="w-full h-full object-cover"
                       loading="lazy"
+                      decoding="async"
                     />
                     <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-2">
                       <p className="text-xs text-white font-medium text-center">
-                        {language === "uz" ? imageLabels[index].uz : imageLabels[index].ru}
+                        {language === "uz" ? labelFor(index).uz : labelFor(index).ru}
                       </p>
                     </div>
                   </div>
