@@ -91,12 +91,6 @@ const SEO = ({
       <meta name="twitter:image" content={image} />
       <meta name="twitter:site" content="@NDM_uz" />
 
-      {/* Yandex Verification */}
-      <meta name="yandex-verification" content="your-yandex-verification-code" />
-
-      {/* Google Verification */}
-      <meta name="google-site-verification" content="your-google-verification-code" />
-
       {/* Geographic Meta Tags for Uzbekistan */}
       <meta name="geo.region" content="UZ" />
       <meta name="geo.placename" content="Tashkent" />
